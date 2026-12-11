@@ -54,7 +54,6 @@ jobs:
       - name: Upload wheels
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 7
           name: wheels-linux-${{ matrix.platform.target }}
           path: dist
 
@@ -93,7 +92,6 @@ jobs:
       - name: Upload wheels
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 7
           name: wheels-musllinux-${{ matrix.platform.target }}
           path: dist
 
@@ -121,7 +119,6 @@ jobs:
       - name: Upload wheels
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 7
           name: wheels-windows-${{ matrix.platform.target }}
           path: dist
 
@@ -155,7 +152,6 @@ jobs:
       - name: Upload wheels
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 7
           name: wheels-macos-${{ matrix.platform.target }}
           path: dist
 
@@ -174,7 +170,6 @@ jobs:
       - name: Upload sdist
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 7
           name: wheels-sdist
           path: dist
 
